@@ -2,25 +2,7 @@
 
 ## Primary Workflow
 1. Open the table's `_entries.md`.
-2. Add a line `---` after the last entry, then add the new entry's fields (see below).
-3. Use only listed values for `order`ed fields (category, settings, rarity, etc.). Unlisted values show in red. New values can be added to `_data/lists.yml` or directly to `order` in the table's `.yml` file (`_data/tables/`).
-4. Use only listed tags from the table's `tags` list. Do not include auto-tags; they will apply automatically if their conditions are met. New tags and auto-tags can be added to `tags` and `auto_tags`, respectively, in the table's `.yml` file (`_data/tables/`).
-5. If a field is appended to other text (`condition`, `note_rarity`), start it with its own punctuation (i.e., ", which you take when you are hit by an attack roll or targeted by the Magic Missile spell").
-
-## Appended Fields
-Some fields are added to the end of other text exactly as written, with no automatic space, comma, or semicolon.
-
-| Field | Example |
-| --- | --- |
-| `condition` (for spells) | `condition: , which you take when you are hit by an attack roll` |
-| `note_rarity` (for items) | `note_rarity: ; See table` |
-
-If an item has `attunement: true` and a `note_rarity`, begin the note with its own punctuation (`; See table`), giving `(Requires Attunement; See table)`. Without the punctuation, you get `Requires AttunementSee table`. When `attunement: false`, the note stands alone (`See table`, giving `(See table)`).
-
-Not every `note_KEY` field works this way. `note_category` (items) and `note_type` (monsters) get their parentheses from the template, so write only the words (`note_type: Welterbeast`, not `note_type: (Welterbeast)`).
-
-## Entry Format
-The spell table's entries and fields are used as an example, but all search tables follow the same basic structure.
+2. Add a line `---` after the last entry, then add the new entry's fields. The spell table's entries and fields are used as an example, but all search tables follow the same basic structure.
 
 ```text
 name: Example Spell
@@ -42,6 +24,22 @@ A second paragraph is fine; it just continues the field above.
 
 name: Next Entry...
 ```
+
+3. Use only listed values for `order`ed fields (category, settings, rarity, etc.). Unlisted values show in red. New values can be added to `_data/lists.yml` or directly to `order` in the table's `.yml` file (`_data/tables/`).
+4. Use only listed tags from the table's `tags` list. Do not include auto-tags; they will apply automatically if their conditions are met. New tags and auto-tags can be added to `tags` and `auto_tags`, respectively, in the table's `.yml` file (`_data/tables/`).
+5. If a field is appended to other text (`condition`, `note_rarity`), start it with its own punctuation (i.e., ", which you take when you are hit by an attack roll or targeted by the Magic Missile spell").
+
+## Appended Fields
+Some fields are added to the end of other text exactly as written, with no automatic space, comma, or semicolon.
+
+| Field | Example |
+| --- | --- |
+| `condition` (for spells) | `condition: , which you take when you are hit by an attack roll` |
+| `note_rarity` (for items) | `note_rarity: ; See table` |
+
+If an item has `attunement: true` and a `note_rarity`, begin the note with its own punctuation (`; See table`), giving `(Requires Attunement; See table)`. Without the punctuation, you get `Requires AttunementSee table`. When `attunement: false`, the note stands alone (`See table`, giving `(See table)`).
+
+Not every `note_KEY` field works this way. `note_category` (items) and `note_type` (monsters) get their parentheses from the template, so write only the words (`note_type: Welterbeast`, not `note_type: (Welterbeast)`).
 
 ## Named Lists
 Species `traits` and monster `traits`, `actions`, etc. use indented list items. The first key's value is the item's title.
