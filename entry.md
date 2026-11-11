@@ -33,9 +33,7 @@ name: Next Entry...
 | Search Table | Fields |
 | :---: | :--- |
 | Feats | `name`<br> `category`<br> `prerequisite`<br> `repeatable` (`true`/`false`)<br> `tags`<br> `description` |
-| Items | `name`<br> `prefix_category`<br> `category`<br> `note_category`<br> `rarity`<br> `options_rarity`<br> `note_rarity`<br> `attunement`<br> `cost`<br> `options_cost`<br> `note_cost`<br> `weight`<br> `options_weight`<br> `note_weight`<br> `setting`<br> `note_setting`, `variant`, `note_variant`, `tags`, `description` |
-
-`name`, `prefix_category`, `category`, `note_category`, `rarity`, `options_rarity`, `note_rarity`, `attunement`, `cost`, `options_cost`, `note_cost`, `weight`, `options_weight`, `note_weight`, `setting`, `note_setting`, `variant`, `note_variant`, `tags`, `description`.
+| Items | `name`<br> `prefix_category`<br> `category`<br> `note_category`<br> `rarity`<br> `options_rarity`<br> `note_rarity`<br> `attunement`<br> `cost`<br> `options_cost`<br> `note_cost`<br> `weight`<br> `options_weight`<br> `note_weight`<br> `setting`<br> `note_setting`<br> `variant`<br> `note_variant`<br> `tags`<br> `description` |
 
 - `prefix_category` goes before the category in the popup (`Martial Melee` + `Weapon`); not shown in the table column.
 - Rarity: leave blank or `none` for mundane items. `Varies` shows "Rarity Varies". `attunement: true` adds "Requires Attunement". `note_rarity` is appended inside the same parentheses exactly as written.
