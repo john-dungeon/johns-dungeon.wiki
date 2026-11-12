@@ -30,24 +30,13 @@ name: Next Entry...
 5. If a field is appended to other text (`condition`, `note_rarity`), start it with its own punctuation (i.e., ", which you take when you are hit by an attack roll or targeted by the Magic Missile spell").
 
 ## Fields
-| Search Table | Fields |
-| :---: | :--- |
-| Feats | `name`<br> `category`<br> `prerequisite`<br> `repeatable` (`true`/`false`)<br> `tags`<br> `description` |
-| Items | `name`<br> `prefix_category`<br> `category`<br> `note_category`<br> `rarity`<br> `options_rarity`<br> `note_rarity`<br> `attunement`<br> `cost`<br> `options_cost`<br> `note_cost`<br> `weight`<br> `options_weight`<br> `note_weight`<br> `setting`<br> `note_setting`<br> `variant`<br> `note_variant`<br> `tags`<br> `description` |
-
-- `prefix_category` goes before the category in the popup (`Martial Melee` + `Weapon`); not shown in the table column.
-- Rarity: leave blank or `none` for mundane items. `Varies` shows "Rarity Varies". `attunement: true` adds "Requires Attunement". `note_rarity` is appended inside the same parentheses exactly as written.
-- Cost is in gold: the tenths digit is silver and the hundredths digit is copper (`0.5` = 5 SP, `0.05` = 5 CP, `400.3` = 400 GP 3 SP). `cost: 0` shows "None"; `Varies` and `Priceless` are shown as written. Weight is in pounds (0.1 lb. or less shows in ounces); `0` shows "Weightless".
-- `setting` is comma-separated. It auto-adds the Setting-Specific tag, the ☁ marker, and the "can only be found in…" note. Never hand-write any of those. `note_setting` adds a sentence to that note.
-- `variant: true` auto-adds the Variant tag and the ⧨ marker. With `note_variant`, it also adds the "Variant." note in the popup.
-- Magic items get the ✦ marker, colored by rarity, from the Magic Item tag.
-- The Items page explains the Augment and Implant categories in dropdowns.
-
-
-
-| Monsters |  |
-| Species |  |
-| Spells |  |
+| Search Table | Fields | Options |
+| :---: | :--- | :--- |
+| Feats | `name`<br> `category`<br> `prerequisite`<br> `repeatable`<br> `tags`<br> `description` | `prose`<br> `prose`<br> `prose`<br> `true`/`false`<br> `prose`<br> `prose` |
+| Items | `name`<br> `prefix_category`<br> `category`<br> `note_category`<br> `rarity`<br> `options_rarity`<br> `note_rarity`<br> `attunement`<br> `cost`<br> `options_cost`<br> `note_cost`<br> `weight`<br> `options_weight`<br> `note_weight`<br> `settings`<br> `note_settings`<br> `variant`<br> `note_variant`<br> `tags`<br> `description` | `prose`<br> `prose`<br> `prose`<br> `prose`<br> `prose`<br> `prose`<br> `prose`<br> `true`/`false`<br> `None`/`#`/`Varies`/`Priceless`<br> `#`/`#-#`<br> `prose`<br> `#`/`Varies`<br> `#`/`#-#`<br> `prose`<br> `prose`<br> `prose`<br> `true`/`false`<br> `prose`<br> `prose`<br> `prose` |
+| Monsters |  |  |
+| Species |  |  |
+| Spells |  |  |
 
 ## Rules
 - Entries are separated by a line that is exactly `---`. To include a horizontal line in a description, use `***`; never use `---`.
