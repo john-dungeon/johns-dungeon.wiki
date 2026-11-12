@@ -10,7 +10,8 @@
 
 | Goal | Go To |
 |:---|:---|
-| Add content (item, spell, etc.) | [Search Table Entries](entry) |
+| Add a page (rule, subclass, etc.) | [Pages](page) |
+| Add a search table entry (item, spell, etc.) | [Search Table Entries](entry) |
 | Edit a search table | [Table Settings](table) |
 | Edit a theme | [Theme Settings](theme) |
 | Look up which file controls what | [Directory](directory) |
