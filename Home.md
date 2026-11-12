@@ -2,7 +2,7 @@
 
 ***Content.*** Content like items, spells, etc. lives in Markdown pages and `_entries.md` files.
 
-***Settings.*** Site settings/theme-specific visuals lives in `_data/` and `_sass/custom/_settings.scss`.
+***Settings.*** Site settings and themes live in `_data/` and `_sass/custom/_settings.scss`.
 
 ***Machinery.*** Site functionality lives in `_includes/`, `_layouts/`, `assets/js/`, `_sass/custom/`.
 
