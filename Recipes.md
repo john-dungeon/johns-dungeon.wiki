@@ -1,26 +1,5 @@
 # Recipes
 
-## Add a setting (world)
-1. Create `settings/NAME.md` (copy a placeholder page, [Writing Pages](Writing-Pages)).
-2. Add the name to `settings` in `_data/lists.yml`.
-3. Use it in `setting:` (items) or `settings:` (monsters, species).
-
-## Add a subclass
-1. Make sure `subclasses/CLASS.md` exists (class stub).
-2. Create `subclasses/CLASS-NAME.md` with `title`, `parent: CLASS`, `grand_parent: Subclasses`, plus either the placeholder keys or the full keys including `outline`.
-
-## Add a page outline (right panel)
-Add `outline:` to the front matter, one quoted title per heading, in order:
-```
-outline:
-  - "Level 3: Blade"
-  - "Level 6: Hone"
-```
-Each title must match its heading text exactly (use the literal `’`). A title with no match shows red in the panel.
-
-## Add a rules page
-Create `rules/NAME.md` with `title` and `parent: Rules` (plus `unfinished: true` while empty). The Rules page lists it automatically.
-
 ## Add a column to a table
 1. Add the key to the entries that need it.
 2. Add a column in the table's `.yml` ([Table Settings](Table-Settings)).
@@ -31,9 +10,6 @@ Create `rules/NAME.md` with `title` and `parent: Rules` (plus `unfinished: true`
 1. Create `_data/tables/NAME.yml`, `NAME/_entries.md` (at least one entry), and `_includes/table/templates/TEMPLATE.md` (copy `feat.md`, the simplest; prefix its variables).
 2. Create `NAME/index.md` with `title`, `parent: Home`, `has_children: true`, `layout: wiki`, `table: NAME`, `intro`, `quote`. No `nav_order`; Home's link table picks it up.
 3. If prose lives outside `description`, add `search_fields`. Sidebar search picks the table up automatically.
-
-## Add a section with plain pages
-Create `NAME/index.md` with `title`, `parent: Home`, `has_children: true`, `layout: wiki`, `intro`, `quote`, `catalog: true`.
 
 ## Change wording on the site
 Edit the string in `_data/strings.yml`. Do not edit wording inside includes or scripts. (Stat block labels like `**CR**` and `**HP**` live in `monster.md` because they are layout.)
