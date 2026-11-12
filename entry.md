@@ -61,6 +61,9 @@ If an item has `attunement: true` and a `note_rarity`, begin the note with its o
 
 Not every `note_KEY` field works this way. `note_category` (items) and `note_type` (monsters) get their parentheses from the template, so write only the words (`note_type: Welterbeast`, not `note_type: (Welterbeast)`).
 
+## Links
+Links can be included in entries by writing `[[NAME|DISPLAY_NAME]]`. To link to entries on different search tables, use `[[TABLE_NAME:NAME|DISPLAY_NAME]]`.
+
 ### Named Lists
 Species `traits` and monster `traits`, `actions`, etc. use indented list items. The first key's value is the item's title.
 
