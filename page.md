@@ -1,6 +1,6 @@
 # Pages
 
-## Primary Workflow
+## Workflow
 text
 
 ## Add a setting (world)
