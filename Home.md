@@ -11,7 +11,7 @@
 | Goal | Go To |
 |:---|:---|
 | Add a page (rule, subclass, etc.) | [Pages](Pages) |
-| Add a search table entry (item, spell, etc.) | [Search Table Entries](Search_Table_Entries) |
-| Edit a search table | [Search Tables](Search_Tables) |
+| Add a search table entry (item, spell, etc.) | [Search Table Entries](Search-Table-Entries) |
+| Edit a search table | [Search Tables](Search-Tables) |
 | Edit a theme | [Themes](Themes) |
 | Look up which file controls what | [Directory](Directory) |
