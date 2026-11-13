@@ -29,10 +29,41 @@
    - Rule: Nothing else is needed.
    - Setting: Add the name to `settings` in `_data/lists.yml`.
    - Subclass: In the `subclasses/SUBCLASS.md` file, set `parent: CLASS` and `grand_parent: Subclasses`.
-3. If necessary, configure an outline sidebar. First, include `outline` in the front matter, then list the heading titles in their exact text.
+3. If necessary, configure an outline sidebar. First, include `outline` in the front matter, then list the heading titles in their exact text. An example is shown below.
 
 ```
 outline:
-  - "Level 3: Blade"
-  - "Level 6: Hone"
+  - "Heading 1"
+  - "Heading 2"
+```
+
+## Rules
+- Markdown: `*TEXT*` (italic); `**TEXT**` (bold); `<br>`, `\`, or `\\` (line break).
+- Links: `[[NAME]]`, `[[NAME|DISPLAY_NAME]]`, `[[TABLE_NAME:NAME]]`, `[[TABLE_NAME:NAME|DISPLAY_NAME]]`.
+- Headings are bold automatically, so don't use bold Markdown in a heading.
+
+### Classes
+Include a class after a block of text to modify it. An example is shown below.
+
+```
+This is italicized text.
+{: .italic }
+```
+
+| Class | Description |
+| --- | :--- |
+| `{: .catalog }` | Gives a table special formatting, including zebra striping and invisible borders. |
+| `{: .headless }` | Hides the heading of a table. |
+| `{: .indent }` | Indents a block of text. |
+| `{: .italic }` | Italicizes a block of text. |
+
+### Dropdown Text
+Clicking a dropdown title shows/hides body text. An example is shown below.
+
+```
+<details markdown="1">
+<summary markdown="span">**TITLE**</summary>
+
+BODY_TEXT
+</details>
 ```
