@@ -1,5 +1,3 @@
-# Search Table Entries
-
 ## Workflow
 1. Open the table's `_entries.md`.
 2. Add a line `---` after the last entry, then add the new entry's fields (see the Fields section). The spell table's entries and fields are used as an example, but all search tables follow the same basic structure.
