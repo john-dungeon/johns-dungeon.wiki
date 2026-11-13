@@ -1,7 +1,7 @@
-## Workflow
+# Workflow
 1. Create a `PAGE.md` file in the relevant folder, using the front matter keys (see the Front Matter Keys section below).
 
-## Front Matter Keys
+# Front Matter Keys
 | Key | Value | Description |
 | :--- | :--- | :--- |
 | `title` | `prose` | The page's title. It shows up on the site tab and can be used as the `parent` and `grand_parent` keys. |
@@ -35,12 +35,12 @@ outline:
   - "Heading 2"
 ```
 
-## Rules
+# Rules
 - Markdown: `*TEXT*` (italic); `**TEXT**` (bold); `<br>`, `\`, or `\\` (line break).
 - Links: `[[NAME]]`, `[[NAME|DISPLAY_NAME]]`, `[[TABLE_NAME:NAME]]`, `[[TABLE_NAME:NAME|DISPLAY_NAME]]`.
 - Headings are bold automatically, so don't use bold Markdown in a heading.
 
-### Classes
+## Classes
 Include a class after a block of text to modify it. An example is shown below.
 
 ```
@@ -55,7 +55,7 @@ This text will be rendered as italicized text.
 | `{: .indent }` | Indents a block of text. |
 | `{: .italic }` | Italicizes a block of text. |
 
-### Dropdown Text
+## Dropdown Text
 Clicking a dropdown title shows/hides body text. An example is shown below.
 
 ```
