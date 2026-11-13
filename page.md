@@ -46,7 +46,7 @@ outline:
 Include a class after a block of text to modify it. An example is shown below.
 
 ```
-This is italicized text.
+This text will be rendered as italicized text.
 {: .italic }
 ```
 
