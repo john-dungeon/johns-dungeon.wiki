@@ -1,5 +1,17 @@
 # Workflow
 1. Create a `PAGE.md` file in the relevant folder, using the front matter keys (see the Front Matter Keys section below).
+2. Depending on the type of page, do the following:
+   - Index: In the `index.md` file, set `parent: Home`, `has_children: true`, `layout: wiki`, `intro: FLAVOR_TEXT`, `quote: `QUOTE_TEXT`, and `catalog: true`.
+   - Rule: Nothing else is needed.
+   - Setting: Add the name to `settings` in `_data/lists.yml`.
+   - Subclass: In the `subclasses/SUBCLASS.md` file, set `parent: CLASS` and `grand_parent: Subclasses`.
+3. If necessary, configure an outline sidebar. First, include `outline` in the front matter, then list the heading titles in their exact text. An example is shown below.
+
+```
+outline:
+  - "Heading 1"
+  - "Heading 2"
+```
 
 # Front Matter Keys
 | Key | Value | Description |
@@ -21,19 +33,6 @@
 | `search_exclude` | `true`/`false` | Excludes the page from the searchbar. |
 | `redirect_url` | `URL` | Redirects to a certain page upon entering the page. |
 | `nav_order` | `#` | Orders the page on the navigation sidebar. |
-
-2. Depending on the type of page, do the following:
-   - Index: In the `index.md` file, set `parent: Home`, `has_children: true`, `layout: wiki`, `intro: FLAVOR_TEXT`, `quote: `QUOTE_TEXT`, and `catalog: true`.
-   - Rule: Nothing else is needed.
-   - Setting: Add the name to `settings` in `_data/lists.yml`.
-   - Subclass: In the `subclasses/SUBCLASS.md` file, set `parent: CLASS` and `grand_parent: Subclasses`.
-3. If necessary, configure an outline sidebar. First, include `outline` in the front matter, then list the heading titles in their exact text. An example is shown below.
-
-```
-outline:
-  - "Heading 1"
-  - "Heading 2"
-```
 
 # Rules
 - Markdown: `*TEXT*` (italic); `**TEXT**` (bold); `<br>`, `\`, or `\\` (line break).
