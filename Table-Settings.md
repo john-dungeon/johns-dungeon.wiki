@@ -1,9 +1,3 @@
-# Table Settings (`_data/tables/NAME.yml`)
-
-A table named `items` uses three files: `_data/tables/items.yml` (settings and columns), `items/_entries.md` (entries, see [Entry Format](Entry-Format)), and `_includes/table/templates/<template>.md` (popup text). The page needs `layout: wiki` and `table: items` ([Writing Pages](Writing-Pages)).
-
-Current tables: `feats`, `items`, `monsters`, `species`, `spells`.
-
 ## Table-level keys
 
 - `template` (required), `noun` ("Showing 5 of 20 items"), `default_sort` (column key; default the first), `default_dir` (`asc`/`desc`), `placeholder` (search hint; default in `strings.yml`).
