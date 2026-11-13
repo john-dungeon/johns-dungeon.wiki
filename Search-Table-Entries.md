@@ -1,4 +1,4 @@
-## Workflow
+# Workflow
 1. Open the table's `_entries.md`.
 2. Add a line `---` after the last entry, then add the new entry's fields (see the Fields section). The spell table's entries and fields are used as an example, but all search tables follow the same basic structure.
 
@@ -27,7 +27,7 @@ name: Next Entry...
 4. Use only listed tags from the table's `tags` list. Do not include auto-tags; they will apply automatically if their conditions are met. New tags and auto-tags can be added to `tags` and `auto_tags`, respectively, in the table's `.yml` file (`_data/tables/`).
 5. If a field is appended to other text (`condition`, `note_rarity`), start it with its own punctuation (i.e., ", which you take when you are hit by an attack roll or targeted by the Magic Missile spell").
 
-## Fields
+# Fields
 | Search Table | Fields | Options |
 | :---: | :--- | :--- |
 | Feats | `name` (required)<br> `category` (required)<br> `prerequisite`<br> `repeatable`<br> `tags`<br> `description` (required) | `prose`<br> `prose`<br> `prose`<br> `true`/`false` (default)<br> `prose`<br> `prose` |
@@ -36,7 +36,7 @@ name: Next Entry...
 | Species | `name` (required)<br> `article`<br> `description` (required)<br> `age` (required)<br> `type` (required)<br> `size` (required)<br> `speed` (required)<br> `settings`<br> `tags`<br> `traits`<br> &emsp;`trait_#`<br> &emsp;`description` | `prose`<br> `a`/`an` (defaults to either based on `name`'s first letter)<br> `prose`<br> `prose`<br> `prose`<br> `prose`, `SIZE (about #–# feet tall)`<br> `prose`, `SPEED feet`, `SPECIAL_SPEED equal to your Speed`<br> `prose`<br> `prose`<br> `N/A`<br> `prose`<br> `prose`<br> |
 | Spells | `name` (required)<br> `level` (required)<br> `school` (required)<br> `classes` (required)<br> `casting_time` (required)<br> `condition`<br> `ritual`<br> `range` (required)<br> `area`<br> `components` (required)<br> `material`<br> `duration` (required)<br> `concentration_max`<br> `tags`<br> `description` (required) | `prose`<br> `Cantrip`/`#`<br> `prose`<br> `prose`<br> `prose`<br> `prose`<br> `true`/`false` (default)<br> `prose`<br> `prose`<br> `V`, `S`, `M`<br> `prose`<br> `prose`<br> `prose`<br> `prose`<br> `prose` |
 
-## Rules
+# Rules
 - Entries are separated by a line that is exactly `---`. To include a horizontal line in a description, use `***`; never use `---`.
 - One `key: value` per line. Field names are all lowercase (letters, numbers, underscores). Every other line continues the field above, so a description line starting with a lowercase word and a colon (i.e., `note: ...`) unintentionally becomes a new field; capitalized words (i.e., `Resistances: ...`) circumvent this.
 - Values are whitespace-trimmed, so a leading space is lost. A field glued onto other text (`condition`, `note_rarity`) must supply its own leading punctuation whenever necessary.
@@ -47,7 +47,7 @@ name: Next Entry...
 - `options_cost` and `options_weight` list amounts or ranges (i.e., `50, 200, 3-36`). A Min/Max filter keeps the entry if any amount or range overlaps.
 - Entry names must be unique within a search table. Each row's `id` is its slugified name, and links, deep links, and search results rely on it. Two names that slugify the same break these functions.
 
-### Appended Fields
+## Appended Fields
 Some fields are added to the end of other text exactly as written, with no automatic space, comma, or semicolon.
 
 | Field | Example |
@@ -62,7 +62,7 @@ Not every `note_KEY` field works this way. `note_category` (items) and `note_typ
 ## Links
 Links can be included in entries by writing `[[NAME|DISPLAY_NAME]]`. To link to entries on different search tables, use `[[TABLE_NAME:NAME|DISPLAY_NAME]]`.
 
-### Named Lists
+## Named Lists
 Species `traits` and monster `traits`, `actions`, etc. use indented list items. The first key's value is the item's title.
 
 ```text
@@ -77,13 +77,13 @@ actions:
 
 Indent anything starting with `- ` inside a description by two spaces, or it is read as a new item.
 
-### Plurals
+## Plurals
 If a word (like a creature type) has a plural that isn't just "-s", add the unique plural to `_data/plurals.yml`, so it can render as that in an entry.
 
-### Searchable Text
+## Searchable Text
 To make its text searchable from the search bar, add the key to `search_fields` (prose fields only) in the table's `.yml` file (`_data/tables/`). `name` and `description` are searchable by default, so don't add those.
 
-### Stat Block Sections
+## Stat Block Sections
 1. Add `key|Heading` to `ms_section_defs` in `_includes/table/templates/monster.md`.
 2. In the entries, use a named list under that key.
 3. Add the key to `search_fields` in `_data/tables/monsters.yml`.
