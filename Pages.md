@@ -1,5 +1,3 @@
-# Pages
-
 ## Workflow
 1. Create a `PAGE.md` file in the relevant folder, using the front matter keys (see the Front Matter Keys section below).
 
