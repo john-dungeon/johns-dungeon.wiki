@@ -14,7 +14,7 @@ outline:
 ```
 
 # Front Matter Keys
-| Keys | Values | Description |
+| Keys&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Values | Description |
 | :--- | :--- | :--- |
 | `title` | `prose` | The page's title. It shows up on the site tab and can be used as the `parent` and `grand_parent` keys. |
 | `parent` | `prose` | The page's parent page, used for backlinks. |
@@ -24,7 +24,7 @@ outline:
 | `tagline` | `prose` | Includes italicized text under the page's title and the first line of the tooltip on its page link. |
 | `intro` | `prose` | Includes a paragraph under the page's title and tagline. |
 | `summary` | `prose` | Includes text that appears under the tagline in the page link's tooltip. |
-| `catalog`&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br> &emsp;`grand_parent`<br> &emsp;`group_by`<br> &emsp;`columns`<br> &emsp;`max_columns` | `N/A`<br> &emsp;`prose`<br> &emsp;`parent`<br> &emsp;`#`<br> &emsp;`#` | Includes a catalog table of child pages, grouped by `parent` if configured (`grand_parent` must also be configured for this function). |
+| `catalog`<br> &emsp;`grand_parent`<br> &emsp;`group_by`<br> &emsp;`columns`<br> &emsp;`max_columns` | `N/A`<br> &emsp;`prose`<br> &emsp;`parent`<br> &emsp;`#`<br> &emsp;`#` | Includes a catalog table of child pages, grouped by `parent` if configured (`grand_parent` must also be configured for this function). |
 | `table` | `prose` | Includes a search table with entries from a corresponding `_entries.md` file. |
 | `quote` | `prose` | Includes an italicized blockquote at the bottom of the page. |
 | `outline`<br> &emsp;`- ` | `N/A`<br> &emsp;`"HEADING"` | Includes an outline sidebar made of heading titles. |
