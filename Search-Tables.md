@@ -4,7 +4,7 @@ A search table uses three files: `_data/tables/TABLE.yml` (settings and columns)
 | Keys | Values | Description |
 | :--- | :--- | :--- |
 | `search_fields` |  |  |
-| `template` |  |  |
+| `template` (required) |  |  |
 | `noun` |  |  |
 | `default_sort` |  |  |
 | `default_dir` |  |  |
@@ -17,7 +17,7 @@ A search table uses three files: `_data/tables/TABLE.yml` (settings and columns)
 | `limit_min` |  |  |
 | `limit_max` |  |  |
 | `limit_step` |  |  |
-| `columns`<br> &emsp;`- key`<br> &emsp;`label`<br> &emsp;`type`<br> &emsp;`list`<br> &emsp;`rank`<br> &emsp;`number`<br> &emsp;`measure`<br> &emsp;`abbreviate` |  |  |
+| `columns` (required)<br> &emsp;`- key`<br> &emsp;`label`<br> &emsp;`type`<br> &emsp;`list`<br> &emsp;`rank`<br> &emsp;`number`<br> &emsp;`measure`<br> &emsp;`abbreviate`<br> &emsp;`order`<br> &emsp;`blank_as`<br> &emsp;`format`<br> &emsp;`prefix`<br> &emsp;`suffix`<br> &emsp;`unit`<br> &emsp;`zero_label`<br> &emsp;`plain`<br> &emsp;`symbols`<br> &emsp;`labels` &emsp;&emsp;`"KEY"`<br> &emsp;`in_table`<br> &emsp;`note`<br> &emsp;`sortable`<br> &emsp;`filter`<br> &emsp;`match`<br> &emsp;`units`<br> &emsp;`slider`<br> &emsp;`buckets` |  |  |
 
 ## Table Search
 
