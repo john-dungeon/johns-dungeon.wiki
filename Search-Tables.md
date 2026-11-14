@@ -3,21 +3,21 @@ A search table uses three files: `_data/tables/TABLE.yml` (settings and columns)
 ## Table Keys
 | Keys | Values | Description |
 | :--- | :--- | :--- |
-| `search_fields` |  |  |
-| `template` (required) |  |  |
-| `noun` |  |  |
-| `default_sort` |  |  |
-| `default_dir` |  |  |
-| `placeholder` |  |  |
-| `dialog` |  |  |
-| `tags` |  |  |
+| `search_fields` | `[FIELD]` (defaults to `[description]`) |  |
+| `template` (required) | `prose` |  |
+| `noun` | `prose` |  |
+| `default_sort` | `KEY` |  |
+| `default_dir` | `asc` (default)/`desc` |  |
+| `placeholder` | `prose` |  |
+| `dialog` | `N/A` (default), `statblock` |  |
+| `tags` | `prose` |  |
 | `auto_tags`<br> &emsp;`- { tag, CONDITION }` |  |  |
 | `markers`<br> &emsp;`symbol`<br> &emsp;`tag`<br> &emsp;`color_by`<br> &emsp;`label` |  |  |
 | `limit_default` |  |  |
 | `limit_min` |  |  |
 | `limit_max` |  |  |
 | `limit_step` |  |  |
-| `columns` (required)<br> &emsp;`- key`<br> &emsp;`label`<br> &emsp;`type`<br> &emsp;`list`<br> &emsp;`rank`<br> &emsp;`number`<br> &emsp;`measure`<br> &emsp;`abbreviate`<br> &emsp;`order`<br> &emsp;`blank_as`<br> &emsp;`format`<br> &emsp;`prefix`<br> &emsp;`suffix`<br> &emsp;`unit`<br> &emsp;`zero_label`<br> &emsp;`plain`<br> &emsp;`symbols`<br> &emsp;`labels` &emsp;&emsp;`"KEY"`<br> &emsp;`in_table`<br> &emsp;`note`<br> &emsp;`sortable`<br> &emsp;`filter`<br> &emsp;`match`<br> &emsp;`units`<br> &emsp;`slider`<br> &emsp;`buckets` |  |  |
+| `columns` (required)<br> &emsp;`- key`<br> &emsp;`label`<br> &emsp;`type`<br> &emsp;`list`<br> &emsp;`rank`<br> &emsp;`number`<br> &emsp;`measure`<br> &emsp;`abbreviate`<br> &emsp;`order`<br> &emsp;`blank_as`<br> &emsp;`format`<br> &emsp;`prefix`<br> &emsp;`suffix`<br> &emsp;`unit`<br> &emsp;`zero_label`<br> &emsp;`plain`<br> &emsp;`symbols`<br> &emsp;`labels`<br> &emsp;&emsp;`"KEY"`<br> &emsp;`in_table`<br> &emsp;`note`<br> &emsp;`sortable`<br> &emsp;`filter`<br> &emsp;`match`<br> &emsp;`units`<br> &emsp;`slider`<br> &emsp;`buckets` | DELETE LATER`N/A`<br> &emsp;`prose`<br> &emsp;`prose`<br> &emsp;`prose`<br> &emsp;`list`<br> &emsp;`rank`<br> &emsp;`number`<br> &emsp;`measure`<br> &emsp;`abbreviate`<br> &emsp;`order`<br> &emsp;`blank_as`<br> &emsp;`format`<br> &emsp;`prefix`<br> &emsp;`suffix`<br> &emsp;`unit`<br> &emsp;`zero_label`<br> &emsp;`plain`<br> &emsp;`symbols`<br> &emsp;`labels`<br> &emsp;&emsp;`"KEY"`<br> &emsp;`in_table`<br> &emsp;`note`<br> &emsp;`sortable`<br> &emsp;`filter`<br> &emsp;`match`<br> &emsp;`units`<br> &emsp;`slider`<br> &emsp;`buckets` |  |
 
 ## Table Search
 
