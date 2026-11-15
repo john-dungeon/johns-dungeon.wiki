@@ -35,9 +35,9 @@ A search table uses three files: `_data/tables/TABLE.yml` (settings and columns)
 | `zero_label` | `prose` | Replaces a value of `0` with this value. |
 | `plain` | `true`/`false` (default) | For `list` type columns only. If an entry has notes, it can be hidden in the table cell. |
 | `symbols` | `—` | Shows an icon in the cell in place of the value, with the value in a hoverable tooltip. |
-| `"VALUE"` | `prose` | The icon shown for that value. Quote `"true"` and `"false"`. |
-| `labels` | `—` | Replaces a value with friendlier text in the cell and on Filter buttons. |
-| `"VALUE"` | `prose` | The value that shows a symbol. |
+| `"VALUE"` | `prose` | The icon shown for that value. |
+| `labels` | `—` | Replaces a value with text in the cell and on filter buttons. |
+| `"VALUE"` | `prose` | The text shown for that value. |
 | `in_table` | `true` (default)/`false` | `false` hides the column from the table, but it stays searchable and filterable. |
 | `note` | `—` | For `text` type columns only. Adds text from another entry field to the cell. |
 | `field` | `KEY` | The entry field to pull the text from. |
@@ -47,12 +47,12 @@ A search table uses three files: `_data/tables/TABLE.yml` (settings and columns)
 | `sortable` | `true` (default)/`false` | `false` makes the heading unclickable for sorting. |
 | `filter` | `true` (default)/`false` | `false` skips this column's Filter group. |
 | `match` | `exact` | Search needs a whole-value match. `rank` columns already do this by default. |
-| `units` | `{ UNIT: # }` | For `measure` type columns only. Maps each unit word to its size in a base unit, like `{ foot: 1, feet: 1, mile: 5280 }`. Plurals ending in "s" match automatically. |
-| `slider` | `—` | *Number columns.* Replaces the Min/Max boxes with a double-ended slider. Position 0 is the min label (no lower limit), positions 1 to `max` are numbers, and `max` + 1 is the max label (no upper limit). |
+| `units` | `{ UNIT: # }` | For `measure` type columns only. Maps each unit word to its size in a base unit, like `{ foot: 1, feet: 1, mile: 5280 }`. Plurals ending in "-s" match automatically. |
+| `slider` | `—` | For `number` type columns only. Replaces the "Min/Max" boxes with a double-ended slider. Position 0 is the `min_label`, positions 1 to `max` are numbers, and `max + 1` is the `max label`. |
 | `max` | `#` | The largest numbered position. |
 | `min_label` | `prose` | The label for position 0. Entries whose text equals it count as 0. |
 | `max_label` | `prose` | The label for the top position. Entries whose text equals it count as infinity. |
-| `buckets` | `—` | *Measure columns.* Replaces the `order` buttons with ranges of amounts. List amount buckets from smallest to largest. |
+| `buckets` | `—` | For `measure` type columns only. Replaces the `order` buttons with ranges of amounts. List amount buckets from smallest to largest. |
 | `- BUCKET` | `[prose]`/`{ label: prose, up_to: prose }` | A plain word matches that exact value. `{ label, up_to }` catches amounts up to that size (using `units`), and `{ label }` alone catches every larger amount. |
 
 ## Table Search
