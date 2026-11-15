@@ -6,7 +6,6 @@
    - Setting: Add the name to `settings` in `_data/lists.yml`.
    - Subclass: In the `subclasses/SUBCLASS.md` file, set `parent: CLASS` and `grand_parent: Subclasses`.
 3. If necessary, configure an outline sidebar. First, include `outline` in the front matter, then list the heading titles in their exact text. An example is shown below.
-
 ```
 outline:
   - "Heading 1"
@@ -41,7 +40,6 @@ outline:
 
 ## Classes
 Include a class after a block of text to modify it. An example is shown below.
-
 ```
 This text will be rendered as italicized text.
 {: .italic }
@@ -56,7 +54,6 @@ This text will be rendered as italicized text.
 
 ## Dropdown Text
 Clicking a dropdown title shows/hides body text. An example is shown below.
-
 ```
 <details markdown="1">
 <summary markdown="span">**TITLE**</summary>
