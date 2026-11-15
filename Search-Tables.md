@@ -56,11 +56,18 @@ A search table uses three files: `_data/tables/TABLE.yml` (settings and columns)
 | `- BUCKET` | `[prose]`/`{ label: prose, up_to: prose }` | A plain word matches that exact value. `{ label, up_to }` catches amounts up to that size (using `units`), and `{ label }` alone catches every larger amount. |
 
 ## Table Search
+A search table's search bar has multiple methods to search:
+- Plain words.
+- `field:value` (i.e., `classes:wizard`) searches a column.
+- `"quoted phrase"` keeps words together.
+- `-word` excludes.
+- `#tag` or `tag:word` searches for tags.
+- Numbers accept `cost:>=#`, `cost:<#`, `weight:#-#`, `cr:#`, etc. Words in a number column match its text (i.e., `cr:none`).
+
+This is separate from the sidebar search bar.
 
 ## Columns
 1. Add the key to the entries that need it.
 2. Add a column in the table's `.yml` file (`_data/tables/`).
 3. To show it in the popup, add this reader in the template (`_includes/table/templates/`): `{% include table/field.html packed=include.packed key="KEY" %}`.
 4. To make its text searchable with the search bar, add the key to `search_fields` in the table's `.yml` file (prose fields only).
-
-## Shared Lists
