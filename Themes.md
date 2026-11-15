@@ -29,20 +29,20 @@ A "session" lasts until the site has been closed in every tab for `timeout` minu
 ## Theme Settings (`_data/themes.yml`)
 | Settings | Values | Description |
 | :--- | :--- | :--- |
-| `- id` | `THEME_ID` |  |
-| `label` | `THEME_NAME` |  |
-| `body_font` | `FONT_NAME` |  |
-| `heading_font` | `FONT_NAME` |  |
-| `body_size` | `#` |  |
-| `heading_size` | `#` |  |
-| `heading_weight` | `bold`/`normal` |  |
-| `font_fallback` | `FONT_NAME` |  |
-| `fonts`<br> &emsp;`- { family, file, weight, style, preload }` | `—`<br> &emsp;`- { FONT_NAME, FONT_FILE, # `(defaults to `400`; `200 900` for a variable font)` , normal` (default)/`italic, true`/`false }` |  |
-| `background` | `IMAGE_FILE` |  |
-| `cursor`<br> &emsp;`image`<br> &emsp;`pointer`<br> &emsp;`animated`<br> &emsp;`size`<br> &emsp;`hotspot` | `—`<br> &emsp;`IMAGE_FILE`<br> &emsp;`IMAGE_FILE`<br> &emsp;`true`/`false`<br> &emsp;`#` (px)<br> &emsp;`# #` (x y) |  |
-| `sounds` | `SOUND_SET_ID` |  |
-| `music` | `PLAYLIST_ID` |  |
-| `effects`<br> &emsp;`- { id }` | `—`<br> &emsp;`- { EFFECT_ID, EFFECT_SETTINGS }` | See the Effects |
+| `- id` | `THEME_ID` | The theme's ID. |
+| `label` | `THEME_NAME` | The name that appears on the theme switcher button. |
+| `body_font` | `FONT_NAME` | The font family for body text. |
+| `heading_font` | `FONT_NAME` | The font family for heading text. |
+| `body_size` | `#` | The font size for body text. |
+| `heading_size` | `#` | The font size for heading text. |
+| `heading_weight` | `bold`/`normal` | The weight for heading text. |
+| `font_fallback` | `FONT_NAME` | The theme-agnostic font that appears if the theme's font can't load. |
+| `fonts`<br> &emsp;`- { family, file, weight, style, preload }` | `—`<br> &emsp;`- { FONT_NAME, FONT_FILE, # `(defaults to `400`; `200 900` for a variable font)` , normal` (default)/`italic, true`/`false }` | The settings for the theme's font. `preload: false` skips preloading the fonts, so they have to be loaded on each page. |
+| `background` | `IMAGE_FILE` | The background image of the theme. 2560 × 1440 px is preferable. |
+| `cursor`<br> &emsp;`image`<br> &emsp;`pointer`<br> &emsp;`animated`<br> &emsp;`size`<br> &emsp;`hotspot` | `—`<br> &emsp;`IMAGE_FILE`<br> &emsp;`IMAGE_FILE`<br> &emsp;`true`/`false`<br> &emsp;`#` (px)<br> &emsp;`# #` (x y) | `cursor` is the cursor's image. `pointer` is the cursor's image when hovering over clickable elements. `animated` allows a cursor to move. `hotspot` is where on the image that clicking is located. |
+| `sounds` | `SOUND_SET_ID` | The set of sounds used for the theme, configurable in `_data/audio.yml`. |
+| `music` | `PLAYLIST_ID` | The playlist used for the theme, configurable in `_data/audio.yml`. |
+| `effects`<br> &emsp;`- { id }` | `—`<br> &emsp;`- { EFFECT_ID, EFFECT_SETTINGS }` | The ambient effects of the theme. Find effects in `assets/js/site/effects/`. |
 
 ## Add a Font
 Put files in `assets/fonts/`. Add one line per file under `fonts:`, then name the families in `body_font` and `heading_font`. An example is shown below.
