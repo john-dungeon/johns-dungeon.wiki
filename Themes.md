@@ -1,10 +1,10 @@
-# Entrance Screen, Sessions
+# Entrance Screen
 A "session" lasts until the site has been closed in every tab for `timeout` minutes (`_data/session.yml`).
 
 ## Entrance Screen Settings (`_data/gate.yml`)
 | Settings | Values | Description |
 | :--- | :--- | :--- |
-| `enabled` | `true`/`false` | Sessions trigger the entrance screen or skip it. |
+| `enabled` | `true`/`false` | Starting sessions trigger the entrance screen or skip it. |
 | `image` | `assets/images/IMAGE_FILE`  | The image used for the entrance screen. |
 | `focus` | `# #` (x y in px)/`#% #%` (x y in percent of `image`) | The point on `image` that is zoomed into. |
 | `scale` | `#` (multiplier) | How far `image` is zoomed in. |
@@ -12,9 +12,25 @@ A "session" lasts until the site has been closed in every tab for `timeout` minu
 | `darken` | `#` (seconds) | The duration of the fade to black. |
 | `fade` | `#` (seconds) | The duration of the fade to site. |
 
-# Themes, Fonts
+# Fonts
+Put files in `assets/fonts/`. Add one line per file under `fonts:`, then name the families in `body_font` and `heading_font`. An example is shown below.
+```
+fonts:
+  - { family: Crimson Pro, file: assets/fonts/CrimsonPro-Regular.ttf }
+  - { family: Crimson Pro, file: assets/fonts/CrimsonPro-Italic.ttf, style: italic }
+```
 
-## Add a Theme
+# Site Wording
+Edit the string in `_data/strings.yml`. Do not edit wording inside includes or scripts. Stat block labels like `**CR**` and `**HP**` live in `_includes/table/templates/monster.md` because they are layout.
+
+# Sounds
+The settings for sound sets and playlists live in `audio.yml`. Sound behavior lives in `site/audio.js`
+
+Sound sets are groups of sound files that play on certain events: `hover` (hovering over a clickable element), `open` (opening an entry popup), `close` (closing an entry popup), `enter` (entrance screen), and `transition` (page change)
+
+Playlists are named lists of music files. When a song ends, another is picked at random (never the same twice in a row unless it is the only one, which loops).
+
+# Themes
 1. Create `_sass/color_schemes/NAME.scss` (copy and rename from an existing one).
 2. Create `assets/css/just-the-docs-NAME.scss`:
    ```
@@ -43,14 +59,3 @@ A "session" lasts until the site has been closed in every tab for `timeout` minu
 | `sounds` | `SOUND_SET_ID` | The set of sounds used for the theme, configurable in `_data/audio.yml`. |
 | `music` | `PLAYLIST_ID` | The playlist used for the theme, configurable in `_data/audio.yml`. |
 | `effects`<br> &emsp;`- { id }` | `—`<br> &emsp;`- { EFFECT_ID, EFFECT_SETTINGS }` | The ambient effects of the theme. Find effects in `assets/js/site/effects/`. |
-
-## Add a Font
-Put files in `assets/fonts/`. Add one line per file under `fonts:`, then name the families in `body_font` and `heading_font`. An example is shown below.
-```
-fonts:
-  - { family: Crimson Pro, file: assets/fonts/CrimsonPro-Regular.ttf }
-  - { family: Crimson Pro, file: assets/fonts/CrimsonPro-Italic.ttf, style: italic }
-```
-
-# Site Wording
-Edit the string in `_data/strings.yml`. Do not edit wording inside includes or scripts. Stat block labels like `**CR**` and `**HP**` live in `_includes/table/templates/monster.md` because they are layout.
