@@ -27,32 +27,23 @@
 # Styling
 | File | Description |
 | :--- | :--- |
-| `` |  |
-| `` |  |
-| `` |  |
-| `` |  |
-| `` |  |
-| `` |  |
-
-- `_sass/color_schemes/`: one colors-only file per theme (`dungeon.scss`, `parchment.scss`). Just the Docs' own `dark` and `light` need none.
-- `assets/css/just-the-docs-ID.scss`: one 3-line stub per theme (`light`, `dark`, `dungeon`, `parchment`). `just-the-docs-default.scss` is loaded by every page first and builds the `color_scheme` theme. **Never delete it.**
-- `_sass/custom/`: all custom CSS, loaded in this order by `custom.scss` (import each file once):
-  - `_settings`: every adjustable visual value, each with `!default`.
-  - `_helpers`: derived variables, the `$panels` map, and the mixins (`outlined`, `outlined-button`, `muted`, `fit-table`, `accent-on-hover`, `parallax-layer`, `vignette-picture`, `toc-fits`, `panel-fits`, `panel-in-place`, `panel-under-main`) plus `css-max`.
-  - `_theme`: fonts, heading weight and size, body size variable, theme cross-fade.
-  - `_base`: links, scrollbar color, `.indent`, `.italic`, animation speed variable.
-  - `_tables`: flat striped tables (`.catalog`, `.headless`).
-  - `_search-table`: search tables, filter panel, popup.
-  - `_statblock`: the monster popup.
-  - `_panels`: left and right side panels and their buttons.
-  - `_search-bar`: widens the theme's search box to the panel width.
-  - `_tooltip`, `_dropdown`, `_checkbox`, `_dock`: hover bubble, `<details>`, checkboxes, dock.
-  - `_background`, `_cursor`, `_scrollbar`, `_effects`, `_gate`.
-- `assets/fonts/`, `assets/images/` (backgrounds, `cursors/`, `entrance.webp`), `assets/audio/` (plus `music/`), `assets/favicon.webp`. Paths are set in `themes.yml`, `audio.yml`, `gate.yml`.
+| `_sass/color_schemes/` | One color file per theme (`dungeon.scss`, `parchment.scss`). Just the Docs' own `dark` and `light` themes don't need one. |
+| `assets/css/just-the-docs-ID.scss` | One three-line stub per theme (`light`, `dark`, `dungeon`, `parchment`). `just-the-docs-default.scss` is loaded by every page first and builds the `color_scheme` theme. |
+| `_sass/custom/` | All custom CSS, loaded in this order by `custom.scss`:<br> &emsp;`_settings`: Every adjustable visual value, each with `!default`.<br> &emsp;`_helpers`: Derived variables, the `$panels` map, and the mixins (`outlined`, `outlined-button`, `muted`, `fit-table`, `accent-on-hover`, `parallax-layer`, `vignette-picture`, `toc-fits`, `panel-fits`, `panel-in-place`, `panel-under-main`) plus `css-max`.<br> &emsp;`_theme`: Fonts, heading weight and size, body size variable, and theme cross-fade.<br> &emsp;`_base`: Links, scrollbar color, `.indent`, `.italic`, and animation speed variable.<br> &emsp;`_tables`: Flat striped tables (`.catalog`, `.headless`).<br> &emsp;`_search-table`: Search tables, filter panel, and popup.<br> &emsp;`_statblock`: Monster popups.<br> &emsp;`_panels`: Left and right side panels and their buttons.<br> &emsp;`_search-bar`: Widens the theme's search bar to the panel width.<br> &emsp;`_tooltip`, `_dropdown`, `_checkbox`, `_dock`: Hover tooltip, `<details>`, checkboxes, and dock.<br> &emsp;`_background`, `_cursor`, `_scrollbar`, `_effects`, `_gate`: Parallax background, custom cursor, custom scrollbar, ambient effects, and the entrance screen. |
+| `assets/` | Font, image, and audio files. Paths are set in `themes.yml`, `audio.yml`, `gate.yml`. |
 
 # Layout, Reusable HTML (`_layouts/`, `_includes/`)
 | File | Description |
 | :--- | :--- |
+| `_layouts/wiki.html` |  |
+| `text.html` |  |
+| `links.html` |  |
+| `quote.html` |  |
+| `tooltip.html` |  |
+| `` |  |
+| `` |  |
+| `` |  |
+| `` |  |
 | `` |  |
 | `` |  |
 | `` |  |
@@ -121,4 +112,4 @@
 
 ***`_settings.scss`.*** Every value ends in `!default`, so a color scheme can override one for just that theme by writing the same variable without `!default`. Never set `$theme-body-font`, `$theme-heading-font`, `$theme-background`, `$theme-cursor`, `$theme-cursor-pointer`, or `$interactive-selector` in a color scheme. They come from `themes.yml` and `interactive.yml` through `theme.scss.liquid`, which also writes `$heading-weight`, `$body-size`, and `$heading-size` for themes that set them.
 
-**Color Scheme Overrides.** `$stripe-odd-color`, `$stripe-even-color`, `$unlisted-color`, `$missing-background`, and `$marker-colors` (`_helpers.scss` adds `varies` and `variant` to it).
+***Color Scheme Overrides.*** `$stripe-odd-color`, `$stripe-even-color`, `$unlisted-color`, `$missing-background`, and `$marker-colors` (`_helpers.scss` adds `varies` and `variant` to it).
