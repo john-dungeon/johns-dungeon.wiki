@@ -30,6 +30,7 @@ outline:
 | `unfinished` | `true`/`false` | Overrides the page with `404.md`. |
 | `nav_exclude` | `true`/`false` | Excludes the page from the navigation sidebar. |
 | `search_exclude` | `true`/`false` | Excludes the page from the searchbar. |
+| `locked` | `true`/`false` | Restricts the page with a password. Configure the password in `_data/lock.yml`. |
 | `redirect_url` | `URL` | Redirects to a certain page upon entering the page. |
 | `nav_order` | `#` | Orders the page on the navigation sidebar. |
 
