@@ -29,56 +29,39 @@
 | :--- | :--- |
 | `_sass/color_schemes/` | One color file per theme (`dungeon.scss`, `parchment.scss`). Just the Docs' own `dark` and `light` themes don't need one. |
 | `assets/css/just-the-docs-ID.scss` | One three-line stub per theme (`light`, `dark`, `dungeon`, `parchment`). `just-the-docs-default.scss` is loaded by every page first and builds the `color_scheme` theme. |
-| `_sass/custom/` | All custom CSS, loaded in this order by `custom.scss`:<br> &emsp;`_settings`: Every adjustable visual value, each with `!default`.<br> &emsp;`_helpers`: Derived variables, the `$panels` map, and the mixins (`outlined`, `outlined-button`, `muted`, `fit-table`, `accent-on-hover`, `parallax-layer`, `vignette-picture`, `toc-fits`, `panel-fits`, `panel-in-place`, `panel-under-main`) plus `css-max`.<br> &emsp;`_theme`: Fonts, heading weight and size, body size variable, and theme cross-fade.<br> &emsp;`_base`: Links, scrollbar color, `.indent`, `.italic`, and animation speed variable.<br> &emsp;`_tables`: Flat striped tables (`.catalog`, `.headless`).<br> &emsp;`_search-table`: Search tables, filter panel, and popup.<br> &emsp;`_statblock`: Monster popups.<br> &emsp;`_panels`: Left and right side panels and their buttons.<br> &emsp;`_search-bar`: Widens the theme's search bar to the panel width.<br> &emsp;`_tooltip`, `_dropdown`, `_checkbox`, `_dock`: Hover tooltip, `<details>`, checkboxes, and dock.<br> &emsp;`_background`, `_cursor`, `_scrollbar`, `_effects`, `_gate`: Parallax background, custom cursor, custom scrollbar, ambient effects, and the entrance screen. |
+| `_sass/custom/` | All custom CSS, loaded in this order by `custom.scss`:<br> &emsp;`_settings`: Every adjustable visual value, each with `!default`.<br> &emsp;`_helpers`: Derived variables, the `$panels` map, and the mixins (`outlined`, `outlined-button`, `muted`, `fit-table`, `accent-on-hover`, `parallax-layer`, `vignette-picture`, `toc-fits`, `panel-fits`, `panel-in-place`, `panel-under-main`) plus `css-max`.<br> &emsp;`_theme`: Fonts, heading weight and size, body size variable, and theme cross-fade.<br> &emsp;`_base`: Links, scrollbar color, `.indent`, `.italic`, and animation speed variable.<br> &emsp;`_tables`: Flat striped tables (`.catalog`, `.headless`).<br> &emsp;`_search-table`: Search tables, filter panel, and popup.<br> &emsp;`_statblock`: Monster popups.<br> &emsp;`_panels`: Left and right side panels and their buttons.<br> &emsp;`_search-bar`: Widens the theme's search bar to the panel width.<br> &emsp;`_tooltip`, `_dropdown`, `_checkbox`, `_dock`: Hover tooltip, `<details>`, checkboxes, and dock.<br> &emsp;`_background`, `_cursor`, `_scrollbar`, `_effects`, `_gate`: Parallax background, custom cursor, custom scrollbar, ambient effects, and the entrance screen.<br> &emsp;`_lock.scss`: Hides a locked page until the correct password is given. |
 | `assets/` | Font, image, and audio files. Paths are set in `themes.yml`, `audio.yml`, `gate.yml`. |
 
 # Layout, Reusable HTML (`_layouts/`, `_includes/`)
 | File | Description |
 | :--- | :--- |
-| `_layouts/wiki.html` |  |
-| `text.html` |  |
-| `links.html` |  |
-| `quote.html` |  |
-| `tooltip.html` |  |
-| `` |  |
-| `` |  |
-| `` |  |
-| `` |  |
-| `` |  |
-| `` |  |
-| `` |  |
-| `` |  |
-| `` |  |
-| `` |  |
-
-- `_layouts/wiki.html`: the page layout ([Writing Pages](Writing-Pages)).
-- `text.html` (universal text formatter), `links.html` (`[[links]]`), `quote.html`, `tooltip.html`.
-- `catalog.html`: link tables. `search-table.html`: search tables. `backlink.html`: automatic "Back to..." link.
-- `components/sidebar.html`: replaces the theme's sidebar. `panel.html`, `panel-toggles.html`, `outline.html`: panels ([Dock and Panels](Dock-and-Panels)).
-- `gate.html`: entrance screen.
-- `head_custom.html`, `footer_custom.html`, `nav_footer_custom.html`: theme hook points. `head_custom` loads every script, hands data to them, adds `has-right` to `<html>` when the page has an outline, and adds the redirect for class stubs. `footer_custom` holds the "unfinished" quote, back link, dock, and entrance screen. `nav_footer_custom` is the left panel's footer line.
-- `theme.scss.liquid`: builds one theme's stylesheet (fonts, Sass variables, color scheme).
-- `table/`: helpers for `search-table.html` and the search index:
-  - `parse-entry` (entry text to packed fields), `split-entries`, `field` (reads one field), `value`, `cell`, `format` (`money`, `weight`, `cr`, `signed`, or prefix/suffix).
-  - `list`, `join-words`, `plural`, `named-list`, `item-name`, `tags` (including `auto_tags`), `marker`.
-  - `templates/`: `item`, `species`, `spell`, `monster`, `feat` (how fields become popup text).
+| `_layouts/wiki.html` | The page layout. |
+| `text.html` | The universal text formatter. |
+| `links.html` | Formats links (i.e., `[[link]]`). |
+| `quote.html` | Places a quote at the bottom of pages that have it configured. |
+| `tooltip.html` | Creates tooltip bubbles. |
+| `catalog.html` | Creates link tables. |
+| `search-table.html` | Creates search tables. |
+| `backlink.html` | Creates links that route back to the parent page. |
+| `components/sidebar.html`, `panel.html`, `panel-toggles.html` | Replaces the Just the Docs' sidebar. |
+| `outline.html` | Creates a page outline for pages that have it configured. |
+| `gate.html` | The entrance screen. |
+| `lock.html` | Creates the locked page password panel. |
+| `head_custom.html`, `footer_custom.html`, `nav_footer_custom.html` | The theme hook points.<br> &emsp;`head_custom`: Loads every script, hands data to them, adds `has-right` to `<html>` when the page has an outline, and adds the redirect for class stubs.<br> &emsp;`footer_custom`: Holds the unfinished page quote, back link, dock, and entrance screen.<br> &emsp;`nav_footer_custom`: The left panel's footer line. |
+| `theme.scss.liquid` | Builds a theme's stylesheet (fonts, Sass variables, color scheme) |
+| `table/` | Helpers for `search-table.html` and the search index:<br> &emsp;`parse-entry` (entry text to packed fields), `split-entries`, `field` (reads one field), `value`, `cell`, and `format` (`money`, `weight`, `cr`, `signed`, or prefix/suffix).<br> &emsp;`list`, `join-words`, `plural`, `named-list`, `item-name`, `tags` (including `auto_tags`), and `marker`.<br> &emsp;`templates/`: `item`, `species`, `spell`, `monster`, and `feat`. |
 
 # Scripts (`assets/js/`)
 | File | Description |
 | :--- | :--- |
-| `` |  |
-| `` |  |
-| `` |  |
-| `` |  |
-| `` |  |
-| `` |  |
-
-- `session.js`: Decides new visit, forgets old choices, and decides if the entrance screen shows.
-- `theme-switcher.js`: Remembers the theme, swaps its stylesheet, preloads fonts, sets `<html data-theme>`, and announces `themechange`.
-- `effects-snapshot.js`: Keeps effect classes and variables across page loads.
-- `text-size.js`, `panel-toggle.js`, `tooltips.js`.
-- `site/`: `main.js` starts `shared.js`, `dock.js`, `parallax.js`, `hover.js`, `gate.js`, `lock.js`, `audio.js`, `cursor.js`, `scrollbar.js`, `effects.js`, and `effects/`.
-- `search-table/`: These scripts do not import from `site/`.
+| `session.js` | Decides new visit, forgets old choices, and decides if the entrance screen shows. |
+| `theme-switcher.js` | Remembers the theme, swaps its stylesheet, preloads fonts, sets `<html data-theme>`, and announces `themechange`. |
+| `effects-snapshot.js` | Keeps effect classes and variables across page loads. |
+| `text-size.js` | Handles text size changes from the text size setting. |
+| `panel-toggle.js` | Handles the show/hide buttons of the left and right side panels. |
+| `tooltips.js` | Handles tooltips. |
+| `site/` | `main.js` starts `shared.js`, `dock.js`, `parallax.js`, `hover.js`, `gate.js`, `lock.js`, `audio.js`, `cursor.js`, `scrollbar.js`, `effects.js`, and `effects/`. |
+| `search-table/` | Handles all the functions of search tables. These scripts do not import from `site/`. |
 
 # Content
 `feats/`, `items/`, `monsters/`, `rules/`, `settings/`, `species/`, `spells/`, `subclasses/`. Each has an `index.md`. Feats, items, monsters, species, and spells also have an `_entries.md` holding their search table entries.
