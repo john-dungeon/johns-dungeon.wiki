@@ -24,7 +24,7 @@ name: Next Entry...
 ```
 
 3. Use only listed values for `order`ed fields (category, settings, rarity, etc.). Unlisted values show in red. New values can be added to `_data/lists.yml` or directly to `order` in the table's `.yml` file (`_data/tables/`).
-4. Use only listed tags from the table's `tags` list. Do not include auto-tags; they will apply automatically if their conditions are met. New tags and auto-tags can be added to `tags` and `auto_tags`, respectively, in the table's `.yml` file (`_data/tables/`). Most tags are part of tag groups, which are configured in `_data/lists.yml`.
+4. Use only listed tags from the table's `tags` list. Do not include auto-tags; they will apply automatically if their conditions are met. New tags and auto-tags can be added to `tags` and `auto_tags`, respectively, in the table's `.yml` file (`_data/tables/`). Most tags are part of tag groups, which are configured in `_data/lists.yml`. If an entry as multiple subtags from the same parent tag, format the tags like `PARENT[SUBTAG_1,SUBTAG_2]`.
 5. If a field is appended to other text (`condition`, `note_rarity`), start it with its own punctuation (i.e., ", which you take when you are hit by an attack roll or targeted by the Magic Missile spell").
 
 # Fields
